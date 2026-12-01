@@ -147,7 +147,7 @@ class autopostToMastodon
     public function show_configuration_page()
     {
 
-        wp_enqueue_style('autopostToMastodon-configuration', plugin_dir_url(__FILE__) . 'style.css');
+        wp_enqueue_style('autopostToMastodon-configuration', plugin_dir_url(__FILE__) . 'style.css', array(), filemtime(plugin_dir_path(__FILE__) . 'style.css'));
 
         if (isset($_GET['disconnect'])) {
             update_option('autopostToMastodon-token', '');
